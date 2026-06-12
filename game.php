@@ -191,9 +191,9 @@ function jouer($jeu, $case_choisie, $joueur_actif) {
 }
 
 function resultat_final($scores) {
-    if ($scores[1] > $scores[2]) return ["🏆 Joueur 1 gagne ! ({$scores[1]} vs {$scores[2]})", 1];
-    if ($scores[2] > $scores[1]) return ["🏆 Joueur 2 gagne ! ({$scores[2]} vs {$scores[1]})", 2];
-    return ["🤝 Égalité ! ({$scores[1]} graines chacun)", 0];
+    if ($scores[1] > $scores[2]) return [" Joueur 1 gagne ! ({$scores[1]} vs {$scores[2]})", 1];
+    if ($scores[2] > $scores[1]) return [" Joueur 2 gagne ! ({$scores[2]} vs {$scores[1]})", 2];
+    return [" Égalité ! ({$scores[1]} graines chacun)", 0];
 }
 
 // ---------- PERSISTANCE ----------
